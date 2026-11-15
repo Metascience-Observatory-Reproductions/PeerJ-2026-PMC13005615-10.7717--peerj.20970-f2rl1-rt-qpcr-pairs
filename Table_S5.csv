@@ -1,0 +1,31 @@
+patient_id,age,sex,subsite,AJCC_stage,grade,HPV_p16,smoking,alcohol,radiotherapy,F2RL1_Hscore_or_dCt,OS_time_months,OS_event(0/1),DSS_time_months,DSS_event(0/1)
+SD3H_003,55,Male,Oral cavity,II,G3,Negative,Yes,No,Yes,236,5,0,5,1
+SD3H_018,77,Male,Oral cavity,II,G3,Negative,Yes,No,No,256,5,0,5,1
+SD3H_002,58,Male,Larynx,IVA,G3,Negative,Yes,No,No,178,32.6,0,32.4,1
+SD3H_010,67,Male,Larynx,IVA,G1,Positive,No,Yes,No,172,72,0,72,0
+SD3H_012,75,Female,Oropharynx,IVA,G2,Negative,Yes,Yes,Yes,211,22.6,1,19.8,1
+SD3H_006,66,Male,Oropharynx,III,G3,Negative,Yes,Yes,Yes,148,72,0,71.2,0
+SD3H_019,75,Male,Oropharynx,IVB,G2,Negative,No,Yes,No,164,72,0,72,0
+SD3H_025,62,Female,Oral cavity,IVA,G1,Negative,Yes,No,No,229,5,1,5,1
+SD3H_028,47,Male,Oral cavity,IVA,G2,Positive,Yes,Yes,No,131,48.5,0,50.7,0
+SD3H_030,75,Female,Oropharynx,III,G2,Negative,Yes,Yes,Yes,86,72,0,66.1,0
+SD3H_013,64,Female,Oral cavity,III,G3,,Yes,Yes,No,205,12.7,1,12.6,1
+SD3H_014,52,Male,Oropharynx,IVA,G3,Negative,No,Yes,No,288,8.3,0,11.4,1
+SD3H_017,62,Male,Larynx,IVB,G3,Negative,Yes,Yes,No,183,5,1,5,1
+SD3H_001,58,Male,Oropharynx,III,G2,Negative,Yes,Yes,No,160,10.5,0,8.4,1
+SD3H_029,68,Female,Oropharynx,III,G1,Negative,No,Yes,No,235,5,1,5,1
+SD3H_007,50,Male,Oropharynx,IVA,G2,Negative,Yes,Yes,No,171,23,0,22.1,1
+SD3H_027,72,Female,Oropharynx,IVA,G2,Negative,Yes,Yes,Yes,177,72,0,71.6,0
+SD3H_021,66,Male,Larynx,II,G1,Negative,No,No,No,203,7.4,1,8.9,1
+SD3H_011,70,Male,Oral cavity,IVA,G2,Negative,No,No,No,95,26.1,1,23.1,1
+SD3H_022,53,Male,Hypopharynx,III,G2,,No,No,No,180,72,0,69.9,0
+SD3H_009,45,Male,Oral cavity,III,G3,Negative,Yes,No,No,180,72,0,72,0
+SD3H_015,47,Male,Oral cavity,III,G3,,No,No,Yes,153,72,0,69.7,0
+SD3H_008,63,Male,Oral cavity,III,G2,Positive,No,No,No,240,15.3,0,17.1,1
+SD3H_024,63,Female,Oral cavity,IVA,G1,Negative,Yes,No,No,180,72,0,72,0
+SD3H_020,58,Male,Oropharynx,III,G3,Negative,Yes,Yes,No,185,10.5,0,14.2,1
+SD3H_004,50,Female,Hypopharynx,II,G1,Negative,Yes,No,Yes,125,50.6,0,48.4,0
+SD3H_023,64,Male,Larynx,IVA,G2,Negative,Yes,No,No,145,72,0,72,0
+SD3H_026,68,Male,Oral cavity,IVA,G2,Negative,Yes,No,No,113,72,0,69.9,0
+SD3H_005,43,Male,Oropharynx,IVA,G2,Negative,No,No,No,190,17.9,1,17.5,1
+SD3H_016,59,Male,Oral cavity,II,G2,Negative,Yes,No,No,182,24.5,1,24.4,1
