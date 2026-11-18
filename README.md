@@ -21,6 +21,10 @@ as a prognostic and immuno-modulatory factor in head and neck squamous cell carc
 [doi:10.7717/peerj.20970](https://doi.org/10.7717/peerj.20970) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC13005615).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 **Table S6** is a sheet of the article's supplementary workbook `peerj-14-20970-s001.xlsx`. Its
@@ -228,7 +232,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding Statement). "This work was supported by the Shandong Society of Geriatrics 2021 Science and Technology Development Plan (No. LKJGG2021W105). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
