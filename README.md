@@ -49,6 +49,8 @@ What the paper says about it:
 ## Finding
 
 ```python
+import numpy as np
+
 rng = np.random.default_rng(42)
 rel_adjacent = rng.lognormal(np.log(0.6), 0.35, 30)   # draws   0-29
 fold_change  = rng.lognormal(np.log(2.0), 0.40, 30)   # draws  30-59
